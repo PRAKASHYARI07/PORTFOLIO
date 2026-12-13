@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-page: #F5F3EE;
+    --text-primary: #111111;
+    --text-secondary: #6F6F6F;
+    --accent-orange: #FF5A36;
+    --accent-blue: #263BFF;
+    --card-white: #FFFFFF;
+    --border-color: #E2DFD7;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F3EE;
+    color: #111111;
+  }
+
+  body {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F5F3EE;
+    color: #111111;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Typography Helpers */
+.font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-body {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F3EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D5D1C7;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF5A36;
+}
+
+/* Smooth selection */
+::selection {
+  background: #FF5A36;
+  color: #FFFFFF;
+}
+
+/* Grid background dot accents */
+.bg-grid-dots {
+  background-image: radial-gradient(rgba(17, 17, 17, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid #FF5A36;
+  outline-offset: 3px;
+}
+
